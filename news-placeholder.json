@@ -1,0 +1,86 @@
+{
+  "result": {
+    "results": [
+      {
+        "title": "Open Launcher v2.1.0 Released!",
+        "neutralTitle": "Open Launcher Version 2.1.0 Release Notes",
+        "url": "https://openlauncher.example.com/news/v210-release",
+        "superhead": "LAUNCHER UPDATE",
+        "description": "This update focuses on performance and stability. We've squashed some pesky bugs related to memory leaks and introduced a new, faster game startup process. Your feedback makes us better!",
+        "author": "The Open Launcher Team",
+        "image": "https://openlauncher.example.com/images/v210-blog-header.png",
+        "imageAltText": "Open Launcher v2.1.0 featuring a new settings icon and performance graphs",
+        "price": 0.0,
+        "rating": 0.0,
+        "listingCategory": "Update",
+        "tags": [
+          "Update",
+          "Performance"
+        ],
+        "time": 1717254000,
+        "type": "News",
+        "locale": "en-us"
+      },
+      {
+        "title": "New Profile Manager is Here",
+        "neutralTitle": "Introduction of the New Profile Management System",
+        "url": "https://openlauncher.example.com/news/new-profile-manager",
+        "superhead": "FEATURE SPOTLIGHT",
+        "description": "Organizing your Minecraft instances just got easier. The new Profile Manager allows for one-click backups, custom Java argument presets, and visual mod management. Say goodbye to profile clutter!",
+        "author": "The Open Launcher Team",
+        "image": "https://openlauncher.example.com/images/new-profile-manager.png",
+        "imageAltText": "Screenshot of the new profile manager interface showing multiple game instances",
+        "price": 0.0,
+        "rating": 0.0,
+        "listingCategory": "Feature",
+        "tags": [
+          "Feature",
+          "Profiles"
+        ],
+        "time": 1714575600,
+        "type": "News",
+        "locale": "en-us"
+      },
+      {
+        "title": "Minecraft 1.20.4 Now Available",
+        "neutralTitle": "Support for Minecraft Version 1.20.4 Added",
+        "url": "https://openlauncher.example.com/news/minecraft-1-20-4",
+        "superhead": "GAME UPDATE",
+        "description": "Open Launcher now fully supports the latest Minecraft release. Update your game with a single click and dive back into your worlds. Remember to check your mods for compatibility!",
+        "author": "The Open Launcher Team",
+        "image": "https://openlauncher.example.com/images/minecraft-1204-header.jpg",
+        "imageAltText": "Minecraft 1.20.4 official artwork featuring a trail ruins",
+        "price": 0.0,
+        "rating": 0.0,
+        "listingCategory": "Support",
+        "tags": [
+          "Minecraft",
+          "Release"
+        ],
+        "time": 1711897200,
+        "type": "News",
+        "locale": "en-us"
+      },
+      {
+        "title": "Meet the New Integrated Mod Browser",
+        "neutralTitle": "Open Launcher Introduces Built-in Mod Browser",
+        "url": "https://openlauncher.example.com/news/integrated-mod-browser",
+        "superhead": "NEW FEATURE",
+        "description": "Finding and installing mods is now seamless. Browse, download, and manage mods from popular sources directly within Open Launcher, without ever needing to open a web browser.",
+        "author": "The Open Launcher Team",
+        "image": "https://openlauncher.example.com/images/integrated-mod-browser.png",
+        "imageAltText": "The new mod browser interface showing a list of popular mods",
+        "price": 0.0,
+        "rating": 0.0,
+        "listingCategory": "Feature",
+        "tags": [
+          "Mods",
+          "Feature"
+        ],
+        "time": 1709305200,
+        "type": "News",
+        "locale": "en-us"
+      }
+    ]
+  }
+}
