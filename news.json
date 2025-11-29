@@ -1,0 +1,24 @@
+{
+  "result": {
+    "results": [
+      {
+        "title": "",
+        "neutralTitle": "",
+        "url": "",
+        "superhead": "",
+        "description": "",
+        "author": "",
+        "image": "",
+        "imageAltText": "",
+        "price": 0.0,
+        "rating": 0.0,
+        "listingCategory": "",
+        "tags": [
+          "",
+          ""
+        ],
+        "time": 1764356400,
+        "type": "News",
+        "locale": "en-us"
+      }
+}
